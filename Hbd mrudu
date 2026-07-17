@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Girlfriend ❤️</title>
+    <style>
+        body {
+            background: #ffe6f0;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+        }
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            max-width: 500px;
+            margin: auto;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+        }
+        h1 {
+            color: #ff4d88;
+        }
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>❤️ My Girlfriend ❤️</h1>
+    <p><strong>Name:</strong> Your Girlfriend</p>
+    <p><strong>Eyes:</strong> Beautiful ✨</p>
+    <p><strong>Smile:</strong> My Favorite 😊</p>
+    <p><strong>Heart:</strong> Kind & Loving ❤️</p>
+    <p><strong>Special Ability:</strong> Makes my day better instantly.</p>
+    <h2>I Love You Forever ❤️</h2>
+</div>
+
+</body>
+</html>
